@@ -10,5 +10,5 @@ A 90-minute probe of BentoLabs AI's OTel schema contract: a strict validator tha
   1. `python generate_traces.py`
   2. `python send_to_bento.py`
   3. `python verify_classification.py`
-- **Optional live send:** Phase 0 verified the endpoint is public (`POST https://api.bentolabs.ai/v1/traces`, `Authorization: Bearer bl_pk_...`, OTLP/HTTP JSON only — not protobuf). `python send_to_bento.py --send` posts the traces with `BENTOLABS_API_KEY` set.
+- **Optional live send:** Phase 0 verified from Bento's public documentation that the documented endpoint is `POST https://api.bentolabs.ai/v1/traces` and uses `Authorization: Bearer bl_pk_...` (OTLP/HTTP JSON only — not protobuf). Live sending was not performed because no API key was available. `python send_to_bento.py --send` posts the traces with `BENTOLABS_API_KEY` set.
 - **Limitations:** validates against Bento's *documented* mapping, not its hidden implementation; a non-conforming trace is flagged, not asserted as rejected; no Bento API is invented.

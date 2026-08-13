@@ -1,8 +1,9 @@
 """Bento OTel schema validator (Option C) with an optional live send.
 
-Phase 0 verified Bento's endpoint is public and documented
-(https://api.bentolabs.ai/v1/traces, Authorization: Bearer bl_pk_...,
-OTLP/HTTP JSON only). Per scope, the deliverable here is the strict local
+Phase 0 verified from Bento's public documentation that the documented
+endpoint is https://api.bentolabs.ai/v1/traces and uses Authorization Bearer
+bl_pk_... (OTLP/HTTP JSON only). Live sending was not performed because no
+API key was available. Per scope, the deliverable here is the strict local
 validator: it checks a trace against Bento's DOCUMENTED OTel schema contract.
 No generic OTel check is relabelled as Bento-specific — every issue is
 explicitly scoped:
